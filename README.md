@@ -112,3 +112,21 @@ The bootstrap uses 10,000 paired samples, with seeds 96001 for the two
 search pools and 97001 for the fixed test. Compare the policy rows by
 task and seed. Values of 120 assigned on a miss are distinguished by the
 hit indicator.
+
+## Binary likelihood, exploration and structural evaluation time
+
+For Table 8 and Section S22 use Python 3.12.16 with NumPy 2.3.5. Run the commands below from this directory with assertions enabled. Each output path must be new.
+
+    python -B Robustness/robustness.py robustness_replication
+    python -B FixedCharges/charges.py charge_replication
+    python -B ConnectionStudy/interpret.py
+
+Robustness/Results/summary.csv contains the nominal unrestricted policies and the sensitivity comparisons. Use Beta, BoltRatioMultiplier and LegReferenceMultiplier equal to one for the nominal comparison. Excess appears separately in BudgetBenchmarks/Results/summary.csv. The paired effect tables give left minus right. The stage results accumulate measured structural work up to rejection or acceptance. They exclude model fitting, selection and common preparation. These clocks differ from the main 20-start analysis.
+
+## Fixed fees and certificate budgets
+
+FixedCharges/Results gives the direct enumeration and the search trajectories for Proposition 2 and Section S23. The design-specific charge is quoted before selection and remains due if the design fails early. The charge budget does not impose a second query cap.
+
+## Leg sizing and bolt forces
+
+ConnectionStudy/Results provides the wall schedules by offset, mass and check ratios for 13 nominal and 52 modified towers under the same sources of loading. These runs are separate from the searches. The command above uses the public records to derive the local comparisons in Section S24. ConnectionStudy/README.md describes the independent reconstruction of bolt forces from member end actions and the inputs required to repeat the structural calculations.
