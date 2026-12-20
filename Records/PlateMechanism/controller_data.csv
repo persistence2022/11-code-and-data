@@ -1,0 +1,9 @@
+Category,Check,PopulationPairs,PopulationFamilies,SelectedPairs,SelectedFamilies,EnvelopeCapacityDominantBothOrders,ControllerSwitchPairs,PositiveDemandPairs,NegativeDemandPairs,TotalRatioImprovedPairs,MaximumAbsoluteEnvelopeInteraction
+baseline_feasible,CentralPlate,4,2,2,2,2,0,2,0,2,1.04155597725475e-05
+baseline_feasible,CoverPlates,4,2,2,2,2,0,2,0,2,1.07862357959787e-05
+both_necessary,CentralPlate,4,4,4,4,4,0,4,0,4,6.91703563606705e-05
+both_necessary,CoverPlates,4,4,4,4,4,0,3,1,4,6.72213988357484e-05
+single_sufficient,CentralPlate,1,1,1,1,1,0,1,0,1,9.02458871543388e-06
+single_sufficient,CoverPlates,1,1,1,1,1,0,0,1,1,2.18678908103787e-05
+still_infeasible,CentralPlate,183,32,12,2,12,3,8,4,12,0.0134669694107754
+still_infeasible,CoverPlates,183,32,12,2,12,3,8,4,12,0.0123680142785849

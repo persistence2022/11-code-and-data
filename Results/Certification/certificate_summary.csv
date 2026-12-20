@@ -1,0 +1,3 @@
+Pool,PoolSize,InputPass,Feasible,Optimum_kg,Lighter,Minimum,MinWithInit,MaxWithInit,MeanWithInit,Certified
+Original,768,728,22,452113.51764074,201,202,209,213,211,0
+NewFamilies,192,184,13,474749.979322384,52,53,60,64,61.55,100

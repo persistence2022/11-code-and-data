@@ -1,0 +1,11 @@
+﻿AdaptationFamilies,ID,Family,Topology,Package,Truth,TargetOnlyPredictedFeasible,PooledPredictedFeasible,TargetOnlyCorrect,PooledCorrect,OverallErrorReduction,CriticalErrorReduction,TargetOnlyPositiveLatentScreens,PooledPositiveLatentScreens,TrueControllingScreen
+6,S2F020_X1_B00,S2F020,X1,B00,True,True,False,True,False,0.02617661013435842,0.011151059323131873,,FlangeBolt,FatigueLeg
+6,S2F020_X1_B10,S2F020,X1,B10,True,True,False,True,False,0.023181988273239997,0.012123558169497395,,FlangeBolt,FatigueLeg
+6,S2F020_X1_B01,S2F020,X1,B01,True,True,False,True,False,0.022622100794694466,0.012325627679806717,,FlangeBolt,FatigueLeg
+6,S2F020_X1_B11,S2F020,X1,B11,True,True,False,True,False,0.01912637796453559,0.013314789745979994,,FlangeBolt,FatigueLeg
+6,S2F026_X1_B11,S2F026,X1,B11,True,True,False,True,False,-0.01896623945872677,0.01904282393725243,,GussetCentralPlate,FatigueLeg
+6,S2F036_X1_B11,S2F036,X1,B11,True,False,True,False,True,0.07381389929023036,0.5360348203834842,GussetCentralPlate|GussetCoverPlates,,GussetCentralPlate
+8,S2F020_X1_B00,S2F020,X1,B00,True,True,False,True,False,0.0049335024971127114,0.004689416798637991,,FlangeBolt,FatigueLeg
+8,S2F020_X1_B10,S2F020,X1,B10,True,True,False,True,False,0.003932118484652516,0.004896452015039188,,FlangeBolt,FatigueLeg
+8,S2F020_X1_B01,S2F020,X1,B01,True,True,False,True,False,0.003071837484259113,0.004855863844953623,,FlangeBolt,FatigueLeg
+8,S2F036_X1_B11,S2F036,X1,B11,True,False,True,False,True,-0.010043136396768522,-0.076839402759725,GussetCentralPlate|GussetCoverPlates,,GussetCentralPlate

@@ -1,0 +1,9 @@
+DEPENDENCIES AND THIRD-PARTY NOTICES
+
+The numerical code targets MATLAB R2024b. The original calculations used MATLAB 24.2.0.2712019 on Windows with two numerical threads. MATLAB is proprietary software governed by the user's separate MathWorks licence.
+
+Abaqus 2025 is needed only for new runs of the native solver inputs. The independent arithmetic scripts read exported responses and do not start Abaqus.
+
+The Python checks use CPython 3.12.14 and NumPy 2.3.5. Python uses the Python Software Foundation License Agreement. NumPy uses the BSD 3-Clause licence with its bundled-component notices. These runtimes and binary dependencies are not distributed. The local MAT-v5 numeric reader is supplied in Code/Analysis/Audit and does not require SciPy or h5py.
+
+Figure rendering may require ReportLab, pypdf, pypdfium2 and installed Times New Roman fonts. ReportLab 4.4.9 is distributed under a BSD licence. Font files are not included. Editable figures and vector PDFs are supplied separately with the manuscript.

@@ -1,0 +1,10 @@
+Task,Cap,Left,Right,Metric,Difference,Lower95,Upper95,Lower,Tied,Higher
+FixedTest,120,Fraction,Binary,FirstOptimum,-10.71875,-15.31289062,-6.421875,32,12,20
+FixedTest,120,Fraction,Binary,Queries,-1.765625,-3.0625,-0.53125,22,29,13
+FixedTest,120,Fraction,Binary,Area,-0.07253193886,-0.1065307509,-0.04117886519,32,11,21
+FixedTest,120,Excess,Binary,FirstOptimum,-5.109375,-9.75,-0.484375,30,7,27
+FixedTest,120,Excess,Binary,Queries,-1.3125,-2.578125,-0.109375,21,25,18
+FixedTest,120,Excess,Binary,Area,-0.05179232282,-0.0849636184,-0.02044218757,31,5,28
+FixedTest,120,Excess,Fraction,FirstOptimum,5.609375,2.78125,8.5625,19,6,39
+FixedTest,120,Excess,Fraction,Queries,0.453125,-0.65625,1.546875,14,23,27
+FixedTest,120,Excess,Fraction,Area,0.02073961604,0.007849688424,0.03574363454,18,5,41
