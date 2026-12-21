@@ -1,0 +1,5 @@
+Task,BoltRatioMultiplier,Eligible,Feasible,FeasibleFamilies,LargestFeasibleFamily,Minimum,Mass_t,Mandatory,Fail1,Fail2,Fail3,FourCheckFalsePasses,Fail2With8,Fail2With9
+Original,1,728,22,7,12,S2F046_X1_B01,452.1135176,202,0,706,0,0,116,590
+NewFamilies,1,184,13,5,5,CF004_X1_B00,474.7499793,53,0,171,0,0,85,86
+FixedTest,1,324,20,7,9,S2F019_X1_B00,420.1861029,96,44,260,0,5,53,207
+Original,1.05,728,7,4,4,S2F038_X2_B11,460.5130846,239,0,721,0,0,126,595

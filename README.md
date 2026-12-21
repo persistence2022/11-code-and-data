@@ -42,7 +42,7 @@ From the same directory, use a standard Python interpreter with assertions enabl
     python -B recalculate_outcomes.py
     python -B check_prefix.py
 
-Tables 6 and 7 use CertificatePolicy and Ranking. Table S62 and Figure S10 use MatchedDesign. Tables S63 to S66 and Figure S11 use Information and Ranking. Tables S67 to S69 and Figure S12 use CertificatePolicy.
+Table 5 uses Ranking. Table 7 reports the new catalogue timing experiment. Table 8 uses CertificatePolicy. Table S62 and Figure S10 use MatchedDesign. Tables S63 to S66 and Figure S11 use Information and Ranking. Tables S67 to S69 and Figure S12 use CertificatePolicy.
 
 ## Inputs for structural recalculation
 
@@ -62,7 +62,7 @@ outputs. The two analyses remain separate from the MATLAB search above.
     python -B BudgetBenchmarks/holdout.py fixed_replication
 
 Section S19 gives the mass ordering result tested by prefix_identity.py.
-Tables 8 (constant scores), 9, S70 and S71 use BudgetBenchmarks/Results. Compare these files
+Tables 6 (fixed scores), 9, S70 and S71 use BudgetBenchmarks/Results. Compare these files
 with budget_replication. Saved multivariate orders are scored again.
 The scalar and reference policies described in that folder are run afresh.
 Table S72 uses BudgetBenchmarks/FixedResults. Compare with fixed_replication.
@@ -105,7 +105,7 @@ From the same directory, run the following command with a fresh destination.
 The outputs correspond to FeedbackPhase/runs.csv, summary.csv and paired.csv.
 BinaryToFraction and FractionToBinary apply the new score to the entire
 history at the first feasible return, including the initial observations. The 12 initial evaluations
-are common to all four policies. Table 8 uses Group = All for Original
+are common to all four policies. Table 6 uses Group = All for Original
 and NewFamilies. The fixed test comparison is reported in Section S20.
 Indices are one-based row indices in the corresponding decision data file.
 The bootstrap uses 10,000 paired samples, with seeds 96001 for the two
@@ -115,7 +115,7 @@ hit indicator.
 
 ## Binary likelihood, exploration and structural evaluation time
 
-For Table 8 and Section S22 use Python 3.12.16 with NumPy 2.3.5. Run the commands below from this directory with assertions enabled. Each output path must be new.
+For Table 6 and Section S22 use Python 3.12.16 with NumPy 2.3.5. Run the commands below from this directory with assertions enabled. Each output path must be new.
 
     python -B Robustness/robustness.py robustness_replication
     python -B FixedCharges/charges.py charge_replication
@@ -162,3 +162,13 @@ floor, is at most 1.25 and strictly below OpenUpperBound. The comparison
 uses exact rational bounds before conversion to decimal values. Compatibility
 with a common multiplier concerns the parameterization alone. Feasible
 records the outcome of the structural checks.
+
+## Structural calculations and selection under stage charges
+
+The search trajectories and the original check ratios use members assigned to their own panels for the wind projection. The complete union in Section S25 is a separate structural comparison. Run each additional calculation from this directory with a new output folder.
+
+- FatigueReference/README.md describes the static unit moments and the recovery of the three nominal fatigue demands from aggregated branch coefficients in Section S2.4.
+- ProjectionGeometry/README.md explains the member projections and the two area definitions in Sections S2.1 and S25.
+- WindResponse/README.md gives the structural comparison under the alternative projected areas. Table S80 concerns wind added to the lattice and transition.
+- ScoreComparisons/README.md describes the rejection scores, history comparisons and sensitivity of the loss decomposition in Section S26 and Tables S81 and S82.
+- StageCharges/README.md gives the tariffs, budgets and trajectory fields for Proposition 3, Table 10 and Table S83.
