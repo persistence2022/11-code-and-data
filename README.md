@@ -103,8 +103,8 @@ From the same directory, run the following command with a fresh destination.
     python -B feedback_phase.py phase_replication
 
 The outputs correspond to FeedbackPhase/runs.csv, summary.csv and paired.csv.
-BinaryToFraction and FractionToBinary switch the score used to rank all
-observations after the first feasible return. The 12 initial evaluations
+BinaryToFraction and FractionToBinary apply the new score to the entire
+history at the first feasible return, including the initial observations. The 12 initial evaluations
 are common to all four policies. Table 8 uses Group = All for Original
 and NewFamilies. The fixed test comparison is reported in Section S20.
 Indices are one-based row indices in the corresponding decision data file.
@@ -130,3 +130,35 @@ FixedCharges/Results gives the direct enumeration and the search trajectories fo
 ## Leg sizing and bolt forces
 
 ConnectionStudy/Results provides the wall schedules by offset, mass and check ratios for 13 nominal and 52 modified towers under the same sources of loading. These runs are separate from the searches. The command above uses the public records to derive the local comparisons in Section S24. ConnectionStudy/README.md describes the independent reconstruction of bolt forces from member end actions and the inputs required to repeat the structural calculations.
+
+## Rejection history and feasible leg schedules
+
+Use Python 3.12.16 with NumPy 2.3.5, run from this directory with
+assertions enabled and specify a new output directory.
+
+    python -B design_diagnostics.py design_replication
+
+Compare the three output files with those in DesignDiagnostics.
+For the original 768 designs (728 admitted), runs.csv contains the 64
+paired trajectories per switch in Section S22. At the first pass,
+Rescore assigns violation fractions to all past rejections, Mixed keeps
+their binary labels and Reset removes them from the fitted model. All
+three retain the first pass, assign zero to passes and use fractions for
+subsequent rejections. With one observation, Reset maximizes posterior
+variance. All variants keep the 12 initial designs, exclude previously queried
+designs and retain the incumbent when the model changes. Indices use the one-based Index column for Original in
+Results/MatchedDesign/candidates.csv. The 728 admitted designs retain
+their row indices from the 1,152 designs, so an index may exceed 768.
+
+The summary.csv file also reports aggregate results for nominal DPOF, Fraction, Probit and
+Binary trajectories from Robustness/Results/runs.csv. Counts at 30 and
+120 queries include initialization. A miss contributes 120 to the first
+optimum index. MeanExtraMassAt120_t averages the difference between
+the incumbent and the catalogue minimum over all 64 starts in tonnes.
+
+For Section S24, walls.csv intersects the three nearest-millimeter rounding
+intervals. CommonScale equals one if LowerBound, which includes the 0.90
+floor, is at most 1.25 and strictly below OpenUpperBound. The comparison
+uses exact rational bounds before conversion to decimal values. Compatibility
+with a common multiplier concerns the parameterization alone. Feasible
+records the outcome of the structural checks.

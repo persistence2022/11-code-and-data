@@ -1,0 +1,8 @@
+Policy,Starts,HitsBy30,HitsBy120,MeanCappedFirstOptimum,MeanExtraMassAt120_t
+Rescore,64,38,64,29.375,0
+Mixed,64,25,36,70.65625,6.330674631
+Reset,64,30,64,32,0
+DPOF,64,53,64,25.9375,0
+Fraction,64,39,64,29.015625,0
+Probit,64,21,64,38.53125,0
+Binary,64,15,25,87.078125,12.71882152
